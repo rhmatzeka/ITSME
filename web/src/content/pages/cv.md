@@ -10,8 +10,8 @@ Jakarta · [view full CV](https://cv.rahmateka.my.id/)
 
 Web3 developer and final-year Informatics Engineering student who ships smart
 contracts and the apps around them. Campus lead of Superteam Campus Club,
-**9th place at Monad Blitz Jakarta**, **35 merged open-source PRs**
-(ethereum.org, viem, Hyperledger Fabric, dalfox, AMD GAIA), 10+ public Web3
+**9th place at Monad Blitz Jakarta**, **44 merged open-source PRs**
+(ethereum.org, Solana Go, viem, Hyperledger Fabric, dalfox, AMD GAIA), 10+ public Web3
 projects on GitHub, and one client web app in production.
 
 ## Experience
@@ -38,6 +38,9 @@ Updated the Devcon Mumbai video page to describe it as a past event.
 **[Hyperledger Fabric](https://github.com/hyperledger/fabric/pull/5652)** (16.8k stars, enterprise blockchain) · merged  
 Fixed a nil member dereference in gossip discovery.
 
+**[Solana Go](https://github.com/solana-foundation/solana-go/pull/527)** (1.6k stars, Solana Go SDK) · merged  
+Exported a JSON-RPC option to send fixed request IDs, with tests for single and batch calls.
+
 **[dalfox](https://github.com/hahwul/dalfox/pulls?q=is%3Apr+author%3Arhmatzeka+is%3Amerged)** (5.4k stars, Rust XSS scanner) · 11 merged  
 DOMPurify, Underscore and Knockout in vulnerable-library detection, library
 versions read from CDN URLs, a CI trigger for embedded data, WAF rule
@@ -49,8 +52,9 @@ Docs and tests brought in line with the current CLI.
 **[viem](https://github.com/wevm/viem/pull/5127)** (3.6k stars, Ethereum TypeScript library) · docs fix  
 **[ECC](https://github.com/affaan-m/ECC/pull/3269)** (290k+ stars) · fixed an IDOR-prone Laravel download example
 
-Also merged: deb-get (4 new packages), gortex (2), repowise, Khronos OpenCL
-ICD Loader, Scoop (2), CrossMacro.
+Also merged: [Caelestia shell](https://github.com/caelestia-dots/shell/pulls?q=is%3Apr+author%3Arhmatzeka+is%3Amerged)
+(13.6k stars, 2 Bluetooth fixes), deb-get (9 new packages), gortex (2),
+repowise, Khronos OpenCL ICD Loader, Scoop (2), CrossMacro.
 
 ## Awards
 
