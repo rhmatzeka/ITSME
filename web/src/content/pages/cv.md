@@ -10,8 +10,8 @@ Jakarta · [view full CV](https://cv.rahmateka.my.id/)
 
 Web3 developer and final-year Informatics Engineering student who ships smart
 contracts and the apps around them. Campus lead of Superteam Campus Club,
-**9th place at Monad Blitz Jakarta**, **44 merged open-source PRs**
-(ethereum.org, Solana Go, viem, Hyperledger Fabric, dalfox, AMD GAIA), 10+ public Web3
+**9th place at Monad Blitz Jakarta**, **46 merged open-source PRs**
+(OpenZeppelin, ethereum.org, Solana Go, viem, Hyperledger Fabric, dalfox, AMD GAIA), 10+ public Web3
 projects on GitHub, and one client web app in production.
 
 ## Experience
@@ -52,7 +52,8 @@ Docs and tests brought in line with the current CLI.
 **[viem](https://github.com/wevm/viem/pull/5127)** (3.6k stars, Ethereum TypeScript library) · docs fix  
 **[ECC](https://github.com/affaan-m/ECC/pull/3269)** (290k+ stars) · fixed an IDOR-prone Laravel download example
 
-Also merged: [Caelestia shell](https://github.com/caelestia-dots/shell/pulls?q=is%3Apr+author%3Arhmatzeka+is%3Amerged)
+Also merged: [OpenZeppelin](https://github.com/pulls?q=is%3Apr+author%3Arhmatzeka+org%3AOpenZeppelin+is%3Amerged)
+(2 fixes in the Compact contracts for Midnight), [Caelestia shell](https://github.com/caelestia-dots/shell/pulls?q=is%3Apr+author%3Arhmatzeka+is%3Amerged)
 (13.6k stars, 2 Bluetooth fixes), deb-get (9 new packages), gortex (2),
 repowise, Khronos OpenCL ICD Loader, Scoop (2), CrossMacro.
 
